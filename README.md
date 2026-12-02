@@ -3,6 +3,7 @@
 Full-stack developer and Computer Engineering graduate (Beykent University, 2026). I build web and mobile apps end to end: React and React Native on the front, Node.js and PostgreSQL behind them, with tests and CI.
 
 - 💼 Previously interned at **Vodafone Türkiye** (2025) and **RoofStacks** (2023)
+- 🏅 **Red Hat Certified Developer in Cloud-native Applications** (EX188)
 - 📍 İstanbul, Türkiye · open to on-site and remote roles
 - 🔭 Looking for junior full-stack / backend positions
 
@@ -21,9 +22,9 @@ Every project has a README explaining the design decisions, automated tests and 
 
 ## Tech
 
-**Languages:** TypeScript, JavaScript, SQL, Swift
-**Frontend:** React, Next.js, Tailwind CSS, TanStack Query
-**Mobile:** React Native, Expo, SwiftUI
-**Backend:** Node.js, Express, REST APIs, WebSockets (Socket.IO), JWT auth
-**Data:** PostgreSQL, Prisma, Sequelize
-**Tools:** Git, GitHub Actions, Docker, Vitest, Testing Library
+- **Languages:** TypeScript, JavaScript, SQL, Swift
+- **Frontend:** React, Next.js, Tailwind CSS, TanStack Query
+- **Mobile:** React Native, Expo, SwiftUI
+- **Backend:** Node.js, Express, REST APIs, WebSockets (Socket.IO), JWT auth
+- **Data:** PostgreSQL, Prisma, Sequelize
+- **Tools:** Git, GitHub Actions, Docker, Vitest, Testing Library
