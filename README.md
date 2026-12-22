@@ -16,6 +16,7 @@ Full-stack developer and Computer Engineering graduate (Beykent University, 2026
 | [**stokla**](https://github.com/suderdagi/stokla) · [live demo](https://stokla-sage.vercel.app) | Inventory SaaS for small businesses: multi-tenant, full stock history, stock can never go negative. | Next.js 15, Server Actions, Prisma, PostgreSQL |
 | [**panelx-admin**](https://github.com/suderdagi/panelx-admin) · [live demo](https://suderdagi.github.io/panelx-admin/) | Admin dashboard for an online store with charts, server-side tables and role-based access. | React, TypeScript, TanStack Query, Recharts |
 | [**haritaly**](https://github.com/suderdagi/haritaly) | Social map app: save places and discover the ones your friends saved nearby. | React Native, Expo, Next.js, Prisma |
+| [**haritaly-mcp**](https://github.com/suderdagi/haritaly-mcp) | MCP server that connects AI assistants to Haritaly, so they can search your saved places and add new ones. | Node.js, TypeScript, MCP SDK, Zod |
 | [**hesapbol-mobile**](https://github.com/suderdagi/hesapbol-mobile) | Split shared expenses and settle up with the fewest payments. | React Native, Expo, TypeScript |
 
 Every project has a README explaining the design decisions, automated tests and a GitHub Actions pipeline.
